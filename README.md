@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<p>Freelance developer based in London</p>
+<p>I'am a web developer in West London.</p>
 
 <p><b>Recent projects</b> <br/>
 Campsite booking website. 
