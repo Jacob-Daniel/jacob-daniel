@@ -14,16 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<p>Freelance Web Developer based in London, with 20 yrs experience.</p>
+<p>Freelance developer based in London</p>
 
 <p><b>Recent projects</b> <br/>
 Campsite booking website. 
 <br/>
 Independent London Coffee Shop website. 
 <br/>
-Umbrella Community Organisation website. 
+Personal portfolio web shop. 
 </p>
-
+<p>I work with modern build and deploy systems across a broad stack.</p>
 <p>Feel free to say hi!</p>
 
 
